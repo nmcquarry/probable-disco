@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Capital Q Partners — Executive Search & Talent Advisory</title>
+  <meta name="description" content="Capital Q Partners — executive search, retained search, and talent advisory. We find exceptional leaders and place them where they’ll thrive."/>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --surface:#0b1220;
+      --muted:#98a0ad;
+      --accent:#0ea5a4;
+      --accent-2:#7c3aed;
+      --card:#0f1724;
+      --white:#ffffff;
+      --radius:14px;
+      --max-width:1100px;
+      --container-pad:24px;
+      --serif: "Georgia", "Times New Roman", serif;
+      --sans: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:var(--sans);
+      background:linear-gradient(180deg,var(--bg) 0%, #071022 100%);
+      color:var(--white);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      padding:40px 16px;
+      display:flex;
+      justify-content:center;
+    }
+    .wrap{
+      width:100%;
+      max-width:var(--max-width);
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:18px;
+      padding:28px;
+      box-shadow:0 8px 30px rgba(2,6,23,0.7);
+      backdrop-filter: blur(6px);
+    }
+
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+      margin-bottom:28px;
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      text-decoration:none;
+      color:inherit;
+    }
+    .logo{
+      width:72px;
+      height:72px;
+      flex:0 0 72px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      border-radius:12px;
+      background:linear-gradient(135deg,var(--accent),var(--accent-2));
+      color:var(--white);
+      font-family:var(--serif);
+      font-weight:700;
+      font-size:36px;
+      box-shadow:0 6px 18px rgba(124,58,237,0.18);
+    }
+    .brand-text{
+      display:flex;
+      flex-direction:column;
+      line-height:1;
+    }
+    .brand-text .name{
+      font-size:16px;
+      letter-spacing:0.06em;
+      font-weight:700;
+    }
+    .brand-text .tag{
+      font-size:12px;
+      color:var(--muted);
+    }
+    nav a{
+      color:var(--muted);
+      text-decoration:none;
+      margin-left:18px;
+      font-size:14px;
+    }
+    .hero{
+      display:flex;
+      gap:28px;
+      align-items:center;
+      justify-content:space-between;
+      flex-wrap:wrap;
+      margin-bottom:32px;
+    }
+    .hero-left{
+      flex:1 1 420px;
+      min-width:260px;
+    }
+    h1{
+      margin:0 0 10px 0;
+      font-size:34px;
+      line-height:1.04;
+      letter-spacing:-0.01em;
+    }
+    .lead{
+      color:var(--muted);
+      margin-bottom:18px;
+      font-size:16px;
+    }
+    .cta-row{display:flex; gap:12px; flex-wrap:wrap}
+    .btn{
+      appearance:none;
+      border:0;
+      padding:12px 18px;
+      font-weight:600;
+      border-radius:10px;
+      cursor:pointer;
+    }
+    .btn-primary{
+      background:linear-gradient(90deg,var(--accent),var(--accent-2));
+      color:var(--white);
+      box-shadow:0 8px 28px rgba(14,165,164,0.12);
+    }
+    .btn-ghost{
+      background:transparent;
+      color:var(--white);
+      border:1px solid rgba(255,255,255,0.06);
+    }
+    .hero-right{
+      flex:0 0 360px;
+      min-width:300px;
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:14px;
+      padding:18px;
+      box-shadow: inset 0 -20px 40px rgba(0,0,0,0.25);
+    }
+    .contact-card p{margin:6px 0;color:var(--muted)}
+    .features{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:14px;
+      margin:22px 0 28px 0;
+    }
+    .feature{
+      background:rgba(255,255,255,0.02);
+      border-radius:12px;
+      padding:14px;
+    }
+    .feature h4{margin:0 0 6px 0}
+    section{margin-bottom:28px}
+    .two-col{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:20px;
+    }
+    @media (max-width:860px){
+      .two-col{grid-template-columns:1fr}
+      header{flex-direction:column;align-items:flex-start;gap:12px}
+      .hero-right{order:2}
+    }
+
+    /* process timeline */
+    .timeline{
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+    }
+    .step{
+      background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));
+      border-radius:10px;
+      padding:12px;
+    }
+    .step h5{margin:0 0 6px 0}
+    footer{
+      display:flex;
+      justify-content:space-between;
+      gap:18px;
+      align-items:center;
+      color:var(--muted);
+      font-size:14px;
+      margin-top:8px;
+      border-top:1px solid rgba(255,255,255,0.02);
+      padding-top:14px;
+    }
+    .social a{margin-left:10px;color:var(--muted);text-decoration:none}
+    .testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+    .testimonial{background:rgba(255,255,255,0.02);padding:14px;border-radius:10px}
+    .small{font-size:13px;color:var(--muted)}
+    input,textarea{
+      width:100%;
+      padding:10px 12px;
+      border-radius:8px;
+      border:1px solid rgba(255,255,255,0.04);
+      background:transparent;
+      color:var(--white);
+      resize:vertical;
+      font-size:14px;
+    }
+    label{display:block;margin-bottom:6px;color:var(--muted);font-size:13px}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    @media (max-width:720px){ .form-grid{grid-template-columns:1fr} }
+    .note{font-size:13px;color:var(--muted);margin-top:10px}
+  </style>
+</head>
+<body>
+  <div class="wrap" role="main">
+    <header>
+      <a class="brand" href="#">
+        <div class="logo" aria-hidden="true">Q</div>
+        <div class="brand-text">
+          <div class="name">CAPITAL Q PARTNERS</div>
+          <div class="tag">Executive Search & Talent Advisory</div>
+        </div>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-left">
+        <h1 id="hero-heading">We place leaders who move companies forward.</h1>
+        <p class="lead">Capital Q Partners is a retained executive search firm that identifies, qualifies, and places senior leaders — quickly, confidentially, and with an emphasis on long-term cultural fit.</p>
+
+        <div class="cta-row">
+          <button class="btn btn-primary" onclick="document.getElementById('contact-form').scrollIntoView({behavior:'smooth'})">Book a Consultation</button>
+          <a class="btn btn-ghost" href="#services" role="button">Our Services</a>
+        </div>
+
+        <div class="features" aria-hidden="false">
+          <div class="feature">
+            <h4>Speed & Rigor</h4>
+            <p class="small">Lean research teams + proven sourcing to fill roles without sacrificing candidate quality.</p>
+          </div>
+          <div class="feature">
+            <h4>Confidential Searches</h4>
+            <p class="small">Discrete retained searches for sensitive or strategic hires.</p>
+          </div>
+          <div class="feature">
+            <h4>Success Guarantee</h4>
+            <p class="small">We stand behind our placements with structured guarantees and follow-up support.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-right" aria-label="Quick contact">
+        <div class="contact-card">
+          <strong>Start a search</strong>
+          <p class="small">Tell us about the role and timeline — we’ll respond within 24 hours during business days.</p>
+          <p><strong>Email</strong><br /><a href="mailto:hello@capitalqpartners.com">hello@capitalqpartners.com</a></p>
+          <p><strong>Phone</strong><br />(555) 123-4567</p>
+          <p class="small">Based in Chicago — we work with clients globally.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section id="services" aria-labelledby="services-heading">
+      <h2 id="services-heading">Services</h2>
+      <div class="two-col" style="margin-top:12px;">
+        <div>
+          <h3>Retained Executive Search</h3>
+          <p class="small">A partnership model for senior-level hiring: we deliver research-backed candidate slates, structured interviews, and offer support through negotiation and onboarding.</p>
+
+          <h3 style="margin-top:12px">Contingency & Project-based Search</h3>
+          <p class="small">Flexible engagements for mid-level and high-volume hiring needs, delivered with the same vetting standards.</p>
+
+          <h3 style="margin-top:12px">Talent Advisory</h3>
+          <p class="small">Compensation benchmarking, organizational design, and leadership assessments to align hiring with business strategy.</p>
+        </div>
+        <div>
+          <h3>Typical Roles We Place</h3>
+          <ul class="small" style="margin-top:6px;">
+            <li>CEO / President</li>
+            <li>Chief Revenue Officer</li>
+            <li>Chief Operating Officer</li>
+            <li>Head of Product / Engineering</li>
+            <li>VP Sales / Marketing</li>
+          </ul>
+
+          <div style="margin-top:18px;">
+            <strong>Fee structures</strong>
+            <p class="small">We offer retained engagements and contingency options — typical retained engagements begin with an upfront commitment and staged payments; ask us about our standard terms and guarantee periods.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" aria-labelledby="process-heading">
+      <h2 id="process-heading">Our Process</h2>
+      <div class="timeline" style="margin-top:12px;">
+        <div class="step">
+          <h5>1. Discovery</h5>
+          <p class="small">We learn your business, success profile, and define must-haves vs. differentiators.</p>
+        </div>
+        <div class="step">
+          <h5>2. Research & Sourcing</h5>
+          <p class="small">Targeted market mapping and outbound outreach to passive and active candidates.</p>
+        </div>
+        <div class="step">
+          <h5>3. Vetting & Interviews</h5>
+          <p class="small">Detailed screenings, reference checks, and behavioral interviewing tailored to your role.</p>
+        </div>
+        <div class="step">
+          <h5>4. Placement & Onboarding</h5>
+          <p class="small">Offer assistance, negotiation support, and structured onboarding check-ins.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Capital Q Partners</h2>
+      <p class="small" style="margin-top:8px">We combine the precision of a research-driven search firm with the responsiveness of a boutique advisor. Our teams are small by design — that means faster decisions, closer client collaboration, and better candidate experiences.</p>
+
+      <div style="margin-top:14px" class="testimonials" aria-label="Client testimonials">
+        <div class="testimonial">
+          <p>"Capital Q helped us find a COO who fit culturally and hit the ground running. The process was discreet and efficient."</p>
+          <p class="small"><strong>— VP, Growth Stage SaaS</strong></p>
+        </div>
+        <div class="testimonial">
+          <p>"Their research work was exceptional. We saw leaders we hadn't found on our own." </p>
+          <p class="small"><strong>— Founder, Financial Services</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Get in touch</h2>
+      <p class="small" style="margin-top:6px">Complete the form below or email us directly at <a href="mailto:hello@capitalqpartners.com">hello@capitalqpartners.com</a>.</p>
+
+      <form id="contact-form" style="margin-top:12px" onsubmit="handleSubmit(event)">
+        <div class="form-grid">
+          <div>
+            <label for="name">Full name</label>
+            <input id="name" name="name" required placeholder="Jane Doe">
+          </div>
+          <div>
+            <label for="company">Company</label>
+            <input id="company" name="company" placeholder="Acme Corp">
+          </div>
+        </div>
+
+        <div style="margin-top:12px;">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@company.com">
+        </div>
+
+        <div style="margin-top:12px;">
+          <label for="message">Message / Role description</label>
+          <textarea id="message" name="message" rows="6" placeholder="Tell us about the role, timeline, and any must-haves."></textarea>
+        </div>
+
+        <div style="margin-top:12px; display:flex; gap:10px; align-items:center;">
+          <button class="btn btn-primary" type="submit">Send Inquiry</button>
+          <div class="note">We reply within 1 business day.</div>
+        </div>
+      </form>
+    </section>
+
+    <footer>
+      <div>&copy; <span id="year"></span> Capital Q Partners — All rights reserved.</div>
+      <div class="social">
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="Twitter">Twitter</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Small client-only "submit" handler; replace with real backend or form provider.
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value || '—';
+      const company = document.getElementById('company').value || '—';
+      const email = document.getElementById('email').value || '—';
+      const message = document.getElementById('message').value || '—';
+      // Basic client-side visual confirmation:
+      alert('Thanks, ' + name + '! Your message has been recorded locally. Replace the form handler with a server endpoint or form service (e.g. Formspree, Netlify Forms, or your backend) to receive messages.');
+      // Reset form
+      e.target.reset();
+    }
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
